@@ -21,7 +21,7 @@
 
 // Type-safe handle on the Worker URL injected at build time via import.meta.env.
 // Falls back to localhost so `pnpm dev` works without a .env file.
-const WORKER_URL = import.meta.env.PUBLIC_WORKER_URL || "http://localhost:8787";
+const WORKER_URL = import.meta.env.PUBLIC_WORKER_URL || "https://nifty-vid.niftyvid.workers.dev";
 
 // ---------- DOM lookup helpers ----------
 
